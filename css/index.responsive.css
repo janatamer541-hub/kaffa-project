@@ -1,0 +1,104 @@
+@media (max-width: 1300px) {
+    nav .navbar-brand{
+        width: 65px;
+    }
+    nav .navbar-toggler {
+color: var(--bs-success);
+    }
+    header .carousel-inner .carousel-item.active .carousel-caption > *
+ {
+    margin-top: 10px;
+ }
+ .navbar-toggler:focus
+ {
+box-shadow: none;
+ }
+ nav .navbar-collapse {
+  
+    text-align: center;
+    
+ }
+ nav .navbar-collapse ul{
+  background-color: #777;
+    border-radius: 10px;
+width: 300px;
+margin: auto;
+
+ }
+ #Beans_Coffee h2 {
+    font-size: clamp(25px, 4.5vw, 70px);
+    font-size: 23px;
+    font-weight: bolder;
+    letter-spacing: 1.5px;
+    text-shadow: 2px 2px 1px #362D27;
+    color: #4D8B55;
+
+
+}
+ button:focus:not(:focus-visible){
+    background-color: white;
+ }
+
+#Menu .nav-tabs{
+    width: max-content;
+ }
+ #Menu .tab-pane .item{
+    transform:scale(1);
+    width: 280px;
+    margin: auto;
+ }
+
+ .parts{
+   margin: auto;
+}
+    .girl-col img{
+   display: none;
+}
+}
+@media (min-width: 371px) and (max-width: 1300px) {
+
+}
+
+@media (min-width: 577px) and (max-width: 1300px) {
+   .girl-col img{
+       width: 100%;
+             min-height:0;
+   }
+ 
+    #Menu .tab-pane .item {
+        transform: scale(1);
+        width: 250px;
+        margin: auto;
+    }
+    .tab-content>.active {
+      margin: 0px;
+    }
+   .girl-col img{
+   display: block;
+  width: 100%;
+
+}
+ 
+}
+
+@media (min-width: 769px) and (max-width: 1300px) {
+
+    .girl-col img{
+   display: block;
+  width: 100%;
+      min-height: 130vh;
+
+}
+.tab-content>.active{
+   margin: 30px;
+}
+
+   .girl-col{
+     display: flex;
+    align-items: flex-end;
+}
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {}
+
+@media (min-width: 1181px) and (max-width: 1300px) {}
